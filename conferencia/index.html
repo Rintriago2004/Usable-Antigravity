@@ -133,17 +133,6 @@ section{padding:5rem 0}
 .partner-stats strong{display:block;font-family:var(--head);font-size:1.6rem;color:var(--primary)}
 .partner-stats span{font-size:.85rem;color:var(--text-2)}
 
-/* Sponsors */
-.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.25rem}
-.tier{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.75rem;display:flex;flex-direction:column}
-.tier.featured{border:2px solid var(--primary);box-shadow:0 12px 32px rgba(89,32,232,.15)}
-.tier h3{font-size:1.25rem}
-.tier .price{font-family:var(--head);font-size:2.2rem;font-weight:800;color:var(--primary);margin:.4rem 0 1rem}
-.tier .price small{font-size:1rem;color:var(--muted);font-weight:500}
-.tier ul{list-style:none;display:grid;gap:.55rem;color:var(--text-2);font-size:.97rem;flex:1}
-.tier li{padding-left:1.5rem;position:relative}
-.tier li::before{content:"✓";position:absolute;left:0;color:var(--primary);font-weight:800}
-.tier .btn{margin-top:1.5rem}
 
 /* Venue + FAQ */
 .venue{background:var(--primary-dark);color:#fff;border-radius:24px;padding:3rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem}
@@ -185,16 +174,15 @@ footer ul{list-style:none;display:grid;gap:.35rem}
 <header class="header">
   <nav class="container nav" aria-label="Main">
     <div style="display:flex;align-items:center;gap:1.25rem">
-      <a href="../index.html" class="logo" aria-label="Usable, back to the main website">
-        <img src="../logo.png" alt="" aria-hidden="true">Usable<span class="dot" aria-hidden="true">.</span>
+      <a href="/" class="logo" aria-label="Usable, back to the main website">
+        <img src="/logo.png" alt="" aria-hidden="true">Usable<span class="dot" aria-hidden="true">.</span>
       </a>
-      <a href="../index.html" class="back">← usable.digital</a>
+      <a href="/" class="back">← usable.digital</a>
     </div>
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#agenda">Agenda</a></li>
       <li><a href="#audience">Who attends</a></li>
-      <li><a href="#sponsors">Sponsors</a></li>
       <li><a href="#venue">Venue</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
@@ -225,7 +213,7 @@ footer ul{list-style:none;display:grid;gap:.35rem}
       </div>
       <p class="core">Two perspectives. One shared direction.</p>
     </div>
-    <img class="photo" src="img/panel.jpg" alt="A round-table talk on stage: four young women, three in power wheelchairs and one in a manual wheelchair, smile as one speaks into a microphone, while the audience and a camera operator look on.">
+    <img class="photo" src="/conferencia/img/panel.jpg" alt="A round-table talk on stage: four young women, three in power wheelchairs and one in a manual wheelchair, smile as one speaks into a microphone, while the audience and a camera operator look on.">
     </div>
   </section>
 
@@ -251,7 +239,7 @@ footer ul{list-style:none;display:grid;gap:.35rem}
           <div class="card feature"><h3>Networking and exchange</h3><p>A space to share challenges and perspectives, and to learn from each other.</p></div>
           <div class="card"><h3>From insight to action</h3><p>We bring these insights into Korea's ecosystem to improve accessibility.</p></div>
         </div>
-        <img class="photo" src="img/audience.jpg" alt="A full audience at an accessibility event in Seoul, with many attendees using wheelchairs, listening to a talk.">
+        <img class="photo" src="/conferencia/img/audience.jpg" alt="A full audience at an accessibility event in Seoul, with many attendees using wheelchairs, listening to a talk.">
       </div>
     </div>
   </section>
@@ -332,8 +320,8 @@ footer ul{list-style:none;display:grid;gap:.35rem}
         <h2 id="org-title">Usable × Muui</h2>
       </div>
       <div class="people">
-        <div class="person"><figure><img src="img/founders.jpg" alt="The two founders of Usable smiling in front of a brick wall."><figcaption>The Usable team</figcaption></figure></div>
-        <div class="person"><figure><img src="img/yunhui.jpg" alt="Yun-hui Hong standing in a busy Seoul subway station."><figcaption>Yun-hui Hong, Founder and Executive Director of Muui</figcaption></figure></div>
+        <div class="person"><figure><img src="/conferencia/img/founders.jpg" alt="The two founders of Usable smiling in front of a brick wall."><figcaption>The Usable team</figcaption></figure></div>
+        <div class="person"><figure><img src="/conferencia/img/yunhui.jpg" alt="Yun-hui Hong standing in a busy Seoul subway station."><figcaption>Yun-hui Hong, Founder and Executive Director of Muui</figcaption></figure></div>
       </div>
     </div>
     <div class="container partner" style="margin-top:3rem">
@@ -342,7 +330,7 @@ footer ul{list-style:none;display:grid;gap:.35rem}
         <p style="margin-top:1rem"><strong>Muui</strong>, our local partner, is a South Korean non-profit removing physical, social and psychological barriers so that disability stops being an everyday obstacle. <strong>Proceeds from the conference fund its work on the ground.</strong></p>
       </div>
       <div class="card">
-        <img class="muui-logo" src="img/muui-logo.jpg" alt="Muui logo">
+        <img class="muui-logo" src="/conferencia/img/muui-logo.jpg" alt="Muui logo">
         <h3>Muui in numbers</h3>
         <div class="partner-stats">
           <div><strong>200+</strong><span>citizen researchers</span></div>
@@ -354,42 +342,10 @@ footer ul{list-style:none;display:grid;gap:.35rem}
     </div>
     <div class="container" style="margin-top:3rem">
       <h3 style="font-size:1.4rem">Muui has collaborated with</h3>
-      <img class="partners-img" src="img/partners.jpg" alt="Logos of organizations Muui has worked with, including LG Electronics, Seoul Metro, Seoul Metropolitan Government, Boehringer Ingelheim, MUSINSA, SM Entertainment, Kiwoom Securities, Hongik University and Impact Square, among others.">
+      <img class="partners-img" src="/conferencia/img/partners.jpg" alt="Logos of organizations Muui has worked with, including LG Electronics, Seoul Metro, Seoul Metropolitan Government, Boehringer Ingelheim, MUSINSA, SM Entertainment, Kiwoom Securities, Hongik University and Impact Square, among others.">
     </div>
   </section>
 
-  <!-- Sponsors -->
-  <section id="sponsors" aria-labelledby="sp-title">
-    <div class="container">
-      <div class="section-head">
-        <span class="kicker">Become a sponsor</span>
-        <h2 id="sp-title">Partner up in building accessible bridges</h2>
-        <p>Support the first Seoul edition and put your brand in front of the people shaping accessibility in Korea.</p>
-      </div>
-      <div class="tiers">
-        <article class="tier">
-          <h3>Bronze</h3><p class="price">€1,250</p>
-          <ul><li>Logo on the sponsors' poster</li><li>Logo on our website and in the email footer</li></ul>
-          <a class="btn btn-dark" href="mailto:ricardo@team-nexio.com?subject=Bronze%20sponsorship">Choose Bronze</a>
-        </article>
-        <article class="tier">
-          <h3>Silver</h3><p class="price">€2,750</p>
-          <ul><li>Everything in Bronze</li><li>Logo on a stage banner</li><li>Promotion on screens during the event</li><li>Social media shout-out (Instagram and TikTok)</li></ul>
-          <a class="btn btn-dark" href="mailto:ricardo@team-nexio.com?subject=Silver%20sponsorship">Choose Silver</a>
-        </article>
-        <article class="tier featured">
-          <h3>Gold</h3><p class="price">€5,000</p>
-          <ul><li>Everything in Silver</li><li>Exhibition stand</li><li>Event photo and video content for your channels</li><li>Mention at the start and end of the event</li></ul>
-          <a class="btn btn-primary" href="mailto:ricardo@team-nexio.com?subject=Gold%20sponsorship">Choose Gold</a>
-        </article>
-        <article class="tier">
-          <h3>Platinum</h3><p class="price">€8,500</p>
-          <ul><li>Everything in Gold</li><li>Main partner with naming rights</li><li>50-minute presentation slot</li></ul>
-          <a class="btn btn-dark" href="mailto:ricardo@team-nexio.com?subject=Platinum%20sponsorship">Choose Platinum</a>
-        </article>
-      </div>
-    </div>
-  </section>
 
   <!-- Venue -->
   <section id="venue" class="alt" aria-labelledby="venue-title">
@@ -423,7 +379,7 @@ footer ul{list-style:none;display:grid;gap:.35rem}
   <section class="cta" id="register" aria-labelledby="cta-title">
     <div class="container">
       <h2 id="cta-title">Join us in Seoul on 11 May 2027</h2>
-      <p>Seats are limited. Reserve yours, or get in touch to sponsor or speak.</p>
+      <p>Seats are limited. Reserve yours, or get in touch to speak.</p>
       <div class="hero-cta" style="justify-content:center">
         <a class="btn btn-dark" href="mailto:ricardo@team-nexio.com?subject=Rethinking%20Disability%20registration">Reserve your seat</a>
         <a class="btn btn-dark" style="background:#fff;color:var(--primary-dark)" href="https://calendly.com/ricardo-team-nexio/30min">Book a call</a>
@@ -448,7 +404,7 @@ footer ul{list-style:none;display:grid;gap:.35rem}
     <div>
       <h3>Organizers</h3>
       <ul>
-        <li><a href="../index.html">usable.digital</a></li>
+        <li><a href="/">usable.digital</a></li>
         <li><a href="https://muui.or.kr">muui.or.kr</a></li>
       </ul>
     </div>
