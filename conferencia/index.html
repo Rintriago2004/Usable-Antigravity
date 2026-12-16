@@ -34,7 +34,8 @@ img{max-width:100%;display:block}
 .logo{display:flex;align-items:center;gap:.5rem;font-family:var(--head);font-weight:800;font-size:1.35rem;color:var(--primary);text-decoration:none}
 .logo img{height:32px;width:auto}
 .logo .dot{color:var(--accent)}
-.back{font-size:.9rem;font-weight:600;color:var(--text-2);text-decoration:none}
+.brand{display:flex;align-items:center;gap:1.25rem;min-width:0}
+.back{font-size:.9rem;font-weight:600;color:var(--text-2);text-decoration:none;white-space:nowrap}
 .back:hover{color:var(--primary)}
 .nav ul{display:flex;gap:1.5rem;list-style:none}
 .nav ul a{color:var(--text-2);text-decoration:none;font-weight:500}
@@ -47,6 +48,7 @@ img{max-width:100%;display:block}
 .btn-dark{background:var(--primary);color:#fff}
 .btn-dark:hover{background:var(--primary-dark)}
 @media (max-width:860px){.nav ul{display:none}}
+@media (max-width:600px){.brand{flex-direction:column;align-items:flex-start;gap:.1rem}.logo{font-size:1.2rem}.logo img{height:26px}.back{font-size:.8rem}.nav .btn{padding:.6rem 1.1rem;font-size:.95rem}}
 
 /* Hero */
 .hero{background:var(--primary);color:#F7F4EE;padding:4.5rem 0;overflow:hidden}
@@ -175,7 +177,7 @@ footer ul{list-style:none;display:grid;gap:.35rem}
 
 <header class="header">
   <nav class="container nav" aria-label="Main">
-    <div style="display:flex;align-items:center;gap:1.25rem">
+    <div class="brand" translate="no">
       <a href="/" class="logo" aria-label="Usable, back to the main website">
         <img src="/logo.png" alt="" aria-hidden="true">Usable<span class="dot" aria-hidden="true">.</span>
       </a>
@@ -319,7 +321,7 @@ footer ul{list-style:none;display:grid;gap:.35rem}
     <div class="container">
       <div class="section-head" style="margin-bottom:0">
         <span class="kicker">Organized by</span>
-        <h2 id="org-title">Usable × Muui</h2>
+        <h2 id="org-title"><span translate="no">Usable</span> × <span translate="no">Muui</span></h2>
       </div>
       <div class="people">
         <div class="person"><figure><img src="/conferencia/img/founders.jpg" alt="The two founders of Usable smiling in front of a brick wall."><figcaption>The Usable team</figcaption></figure></div>
@@ -328,8 +330,8 @@ footer ul{list-style:none;display:grid;gap:.35rem}
     </div>
     <div class="container partner" style="margin-top:3rem">
       <div>
-        <p><strong>Usable</strong> is two entrepreneurs tackling digital accessibility by working with real users, with a network of more than 110 testers with different disabilities. We're in Seoul to become part of the local ecosystem and to build bridges between Asia and Europe.</p>
-        <p style="margin-top:1rem"><strong>Muui</strong>, our local partner, is a South Korean non-profit removing physical, social and psychological barriers so that disability stops being an everyday obstacle. <strong>Proceeds from the conference fund its work on the ground.</strong></p>
+        <p><strong translate="no">Usable</strong> is two entrepreneurs tackling digital accessibility by working with real users, with a network of more than 110 testers with different disabilities. We're in Seoul to become part of the local ecosystem and to build bridges between Asia and Europe.</p>
+        <p style="margin-top:1rem"><strong translate="no">Muui</strong>, our local partner, is a South Korean non-profit removing physical, social and psychological barriers so that disability stops being an everyday obstacle. <strong>Proceeds from the conference fund its work on the ground.</strong></p>
       </div>
       <div class="card">
         <img class="muui-logo" src="/conferencia/img/muui-logo.jpg" alt="Muui logo">
@@ -455,6 +457,7 @@ const store={get(){try{return JSON.parse(localStorage.getItem(KEY)||"[]")}catch(
 let mine=new Set(store.get());
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const nt=s=>esc(s).replace(/\b(Usable|Muui|usable\.digital)\b/g,'<span translate="no">$1</span>');
 const initials=n=>n.split(/\s+/).map(w=>w[0]).join("").slice(0,2).toUpperCase();
 
 function render(){
@@ -477,8 +480,8 @@ function render(){
       : `<article class="session" aria-labelledby="s${s.id}">
           <div class="tags"><span class="tag time">${s.time}–${s.end}</span><span class="tag">${esc(s.track)}</span><span class="tag level">${esc(s.level)}</span></div>
           <h4 id="s${s.id}">${esc(s.title)}</h4>
-          <p>${esc(s.desc)}</p>
-          <div class="speakers">${s.speakers.map(p=>`<div class="speaker"><span class="avatar" aria-hidden="true">${initials(p.n)}</span><span>${esc(p.n)}<small>${esc(p.r)}</small></span></div>`).join("")}</div>
+          <p>${nt(s.desc)}</p>
+          <div class="speakers">${s.speakers.map(p=>`<div class="speaker"><span class="avatar" aria-hidden="true">${initials(p.n)}</span><span>${nt(p.n)}<small>${nt(p.r)}</small></span></div>`).join("")}</div>
           <div class="session-actions"><button type="button" class="add-btn" data-id="${s.id}" aria-pressed="${mine.has(s.id)}">${mine.has(s.id)?"✓ In my agenda":"+ Add to my agenda"}<span class="sr-only">: ${esc(s.title)}</span></button></div>
         </article>`;
     return `<div class="slot"><h3>${s.time}</h3><div class="slot-items">${inner}</div></div>`;
