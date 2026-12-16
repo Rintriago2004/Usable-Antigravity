@@ -52,8 +52,8 @@ img{max-width:100%;display:block}
 .hero{background:var(--primary);color:#F7F4EE;padding:4.5rem 0;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
-.photo{border-radius:24px;width:100%;height:100%;object-fit:cover}
-.hero .photo{aspect-ratio:4/3.2;box-shadow:0 20px 50px rgba(23,21,28,.3)}
+.photo{border-radius:24px;width:100%;object-fit:cover}
+.hero .photo{height:auto;aspect-ratio:1530/1180;box-shadow:0 20px 50px rgba(23,21,28,.3)}
 .eyebrow{display:inline-block;background:var(--bg);color:var(--primary-dark);font-weight:700;font-size:.85rem;padding:.35rem .9rem;border-radius:999px;margin-bottom:1.25rem;letter-spacing:.02em}
 .hero h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:800;max-width:14ch}
 .hero h1 span{color:#fff}
@@ -158,11 +158,12 @@ footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
 footer ul{list-style:none;display:grid;gap:.35rem}
 .feature{background:var(--primary);color:#fff;border-color:var(--primary)}
 .feature h3{color:#fff}.feature p{color:#EDE7FF}
-.about-grid{display:grid;grid-template-columns:2fr 1fr;gap:1.5rem;margin-top:3.5rem;align-items:stretch}
+.about-grid{display:grid;grid-template-columns:2fr 1fr;gap:1.5rem;margin-top:3.5rem;align-items:start}
+.about-grid .photo{aspect-ratio:815/975;height:auto}
 @media (max-width:900px){.about-grid{grid-template-columns:1fr}}
-.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;margin-top:2.5rem}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,380px));gap:2rem;margin-top:2.5rem}
 .person figure{margin:0}
-.person img{border-radius:20px;aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.person img{border-radius:20px;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;width:100%}
 .person figcaption{margin-top:.75rem;color:var(--text-2);font-size:.95rem}
 .muui-logo{height:44px;width:auto;border-radius:6px;margin-bottom:1rem}
 .partners-img{border-radius:20px;background:var(--bg);padding:1rem;margin-top:1.5rem;width:100%}
