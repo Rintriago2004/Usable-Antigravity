@@ -1,851 +1,386 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PRESÉ | Premium Automotive Door Guard — Preserve the design. Protect your car.</title>
-  <meta name="description" content="An understated automotive door protector designed to help protect your car without looking like an aftermarket accessory. Pre-production validation.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usable | Experiencias Digitales Inclusivas</title>
+    <meta name="description" content="Ayudamos a las empresas a crear experiencias digitales verdaderamente inclusivas mediante pruebas de usabilidad con personas con discapacidad.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Enlace de Salto Accesible -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
 
-  <!-- Site Navigation -->
-  <header class="site-header" role="banner">
-    <div class="container nav-container">
-      <div class="brand-wrapper">
-        <a href="#hero" class="brand-logo" aria-label="PRESÉ Home">
-          PRESÉ<span class="accent-dot">.</span>
-        </a>
-        <div class="header-status-badge">
-          <span class="badge-dot"></span>
-          <span data-i18n="headerStatus">Prototype Validation</span>
+    <!-- Navegación -->
+    <header role="banner" class="header">
+        <nav class="navbar" aria-label="Navegación Principal">
+            <div class="container nav-content">
+                <a href="#" class="logo" aria-label="Inicio Usable">
+                    <img src="logo.png" alt="" class="brand-logo" aria-hidden="true">
+                    Usable<span class="dot" aria-hidden="true">.</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="conferencia/index.html">Conferencia 2027</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#contacto" class="btn btn-outline" aria-label="Ir a contacto">Contacto</a>
+                    <a href="https://calendly.com/ricardo-team-nexio/30min?locale=es" target="_blank" rel="noopener noreferrer" class="btn btn-primary" aria-label="Agenda tu llamada hoy en Calendly">Agenda tu llamada</a>
+                    <div class="lang-switcher">
+                        <a href="/index.html" class="active" aria-label="Español">ES</a>
+                        <a href="/en/index.html" aria-label="English">EN</a>
+                        <a href="/de/index.html" aria-label="Deutsch">DE</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main" tabindex="-1">
+        <!-- Inicio / Hero -->
+        <section class="hero" id="inicio" aria-labelledby="hero-heading">
+            <div class="container hero-content">
+                <div class="pill-badge" role="status" aria-label="Enfoque principal">
+                    <span class="badge-new">Pruebas de Usabilidad Inclusivas</span>
+                </div>
+                
+                <h1 id="hero-heading" class="hero-title">Te ayudamos a que tus productos sean <span class="highlight-text">realmente usables.</span></h1>
+                
+                <p class="hero-subtitle">Prueba tu producto digital con personas con discapacidad para entender experiencias de usuario reales, descubrir barreras de usabilidad y mejorar cada interacción para que nadie quede excluido.</p>
+                
+                <div class="hero-cta">
+                    <a href="https://calendly.com/ricardo-team-nexio/30min?locale=es" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-large">Agenda tu llamada hoy</a>
+                </div>
+                <p style="margin-top:1.5rem"><a href="conferencia/index.html"><strong>Nuevo:</strong> Rethinking Disability, conferencia de accesibilidad · 11 mayo 2027, Seúl →</a></p>
+            </div>
+        </section>
+
+        <!-- Sobre Nosotros -->
+        <section class="section about" id="sobre-nosotros" aria-labelledby="about-heading">
+            <div class="container">
+                <div class="grid-2-col align-center">
+                    <div class="about-content">
+                        <h2 class="section-label" id="about-heading">Sobre Nosotros</h2>
+                        <h3 class="section-heading-sm">Sobre Usable</h3>
+                        <p class="section-text-lg">Las empresas invierten en usabilidad, pero sin pruebas reales con personas con discapacidad, no saben si sus productos funcionan. Nuestro equipo tiene experiencia trabajando con tecnologías de asistencia y realizando pruebas de usabilidad en contextos reales.</p>
+                        
+                        <p class="section-text-lg font-medium">Entendemos lo importante que es para tu marca crear experiencias digitales verdaderamente inclusivas. Por eso te ayudamos a identificar problemas de usabilidad que otros no ven.</p>
+                    </div>
+                    
+                    <div class="about-features" aria-label="Puntos clave de Usable">
+                        <ul class="bullet-list">
+                            <li>
+                                <span class="list-icon" aria-hidden="true">✓</span>
+                                <span>Pruebas con usuarios reales</span>
+                            </li>
+                            <li>
+                                <span class="list-icon" aria-hidden="true">✓</span>
+                                <span>Experiencia en tecnologías de asistencia</span>
+                            </li>
+                            <li>
+                                <span class="list-icon" aria-hidden="true">✓</span>
+                                <span>Contextos del mundo real</span>
+                            </li>
+                            <li>
+                                <span class="list-icon" aria-hidden="true">✓</span>
+                                <span>Identificación de barreras ocultas</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Discapacidades -->
+        <section class="section disabilities" id="discapacidades" aria-labelledby="disabilities-heading">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-label">Espectro</h2>
+                    <h3 id="disabilities-heading" class="section-heading">Discapacidades que Testeamos</h3>
+                </div>
+                <div class="disabilities-grid">
+                    <div class="disability-card available">
+                        <span class="disability-status">Disponible</span>
+                        <div class="disability-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                        </div>
+                        <h4 class="disability-title">Discapacidad Visual</h4>
+                        <p class="disability-desc">Ceguera, baja visión y daltonismo.</p>
+                    </div>
+                    <div class="disability-card available">
+                        <span class="disability-status">Disponible</span>
+                        <div class="disability-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+                        </div>
+                        <h4 class="disability-title">Discapacidad Auditiva</h4>
+                        <p class="disability-desc">Sordera y pérdida de audición.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nuestros Servicios -->
+        <section class="section services bg-light" id="servicios" aria-labelledby="services-heading">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-label" id="services-heading">Nuestros Servicios</h2>
+                    <h3 class="section-heading">Soluciones integrales para la usabilidad digital y experiencias de usuario excepcionales</h3>
+                </div>
+                
+                <ul class="feature-grid">
+                    <li class="feature-card">
+                        <div class="feature-icon icon-primary" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                        </div>
+                        <h4 class="feature-title">Recepción de Producto</h4>
+                        <p class="feature-text">Las organizaciones envían su producto para evaluación. Lo evaluamos según sus requisitos específicos y adaptamos el alcance de la revisión en consecuencia.</p>
+                    </li>
+                    <li class="feature-card">
+                        <div class="feature-icon icon-primary" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        </div>
+                        <h4 class="feature-title">Testing con Usuarios Reales</h4>
+                        <p class="feature-text">Pruebas de usabilidad con personas con discapacidad usando sus propias tecnologías de asistencia. Descubre cómo experimentan realmente tu producto.</p>
+                    </li>
+                    <li class="feature-card">
+                        <div class="feature-icon icon-primary" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                        </div>
+                        <h4 class="feature-title">Informe Personalizado</h4>
+                        <p class="feature-text">Recibe un análisis detallado de problemas de usabilidad e interactividad y recomendaciones claras para mejorar.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Valor de Negocio (Stats) -->
+        <section class="section business-value bg-primary-gradient text-white" id="beneficios" aria-labelledby="business-value-heading">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <h2 class="section-label label-light">Valor de Negocio</h2>
+                    <h3 id="business-value-heading" class="section-heading text-white">La accesibilidad no es solo un derecho humano, es una decisión de negocio inteligente.</h3>
+                </div>
+                <div class="stats-row">
+                    <div class="stat-item">
+                        <span class="stat-number">+1.000M</span>
+                        <p class="stat-text">Personas viven con discapacidad en el mundo</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">$13T</span>
+                        <p class="stat-text">En ingresos disponibles</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">42%</span>
+                        <p class="stat-text">De empresas reportan un mayor tráfico tras mejoras de accesibilidad</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">+20%</span>
+                        <p class="stat-text">Mayor satisfacción del usuario</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="section cta-section" id="contacto" aria-labelledby="cta-heading">
+            <div class="container">
+                <div class="cta-wrapper text-center">
+                    <h2 class="section-label">Call to Action</h2>
+                    <h3 id="cta-heading" class="section-heading">¿Listo para crear productos verdaderamente inclusivos?</h3>
+                    <p class="section-text-lg">Descubre cómo las personas con discapacidad experimentan tu producto. Agenda una llamada con nuestro equipo y recibe un plan personalizado de testing.</p>
+                    
+                    <div class="cta-buttons">
+                        <a href="https://calendly.com/ricardo-team-nexio/30min?locale=es" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-large cta-btn">Agenda tu llamada hoy</a>
+                    </div>
+                    
+                    <p class="cta-footer-text">¿Preguntas? Estamos aquí para ayudar. Comuníquese hoy y comencemos la conversación.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo" aria-label="Inicio Usable">
+                        <img src="logo.png" alt="" class="brand-logo" aria-hidden="true">
+                        Usable<span class="dot" aria-hidden="true">.</span>
+                    </a>
+                    <p>Ayudamos a las empresas a crear experiencias digitales verdaderamente inclusivas mediante pruebas de usabilidad con personas con discapacidad.</p>
+                    <p class="font-italic mt-1">Te ayudamos a que tus productos sean realmente usables.</p>
+                </div>
+                
+                <nav class="footer-links" aria-label="Enlaces del sitio">
+                    <h4>Enlaces:</h4>
+                    <ul class="clean-list">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                        <li><a href="conferencia/index.html">Conferencia Rethinking Disability</a></li>
+                    </ul>
+                </nav>
+                
+                <address class="footer-links contact-info" aria-label="Información de contacto">
+                    <h4>Contacto:</h4>
+                    <ul class="clean-list">
+                        <li><a href="mailto:info@usable.digital">info@usable.digital</a></li>
+                        <li><a href="tel:+34637567112">+34 637567112</a></li>
+                    </ul>
+                </address>
+
+                <nav class="footer-links" aria-label="Enlaces legales">
+                    <h4>Legal</h4>
+                    <ul class="clean-list">
+                        <li><a href="#" data-open-modal="modal-legal">Aviso Legal</a></li>
+                        <li><a href="#" data-open-modal="modal-terms">Política de Privacidad</a></li>
+                        <li><a href="#" data-open-modal="modal-cookies">Política de Cookies</a></li>
+                    </ul>
+                </nav>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Usable. Todos los derechos reservados.</p>
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/company/usabledigital/" target="_blank" rel="noopener noreferrer" aria-label="Síguenos en LinkedIn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                </div>
+            </div>
         </div>
-      </div>
+    </footer>
 
-      <nav role="navigation" aria-label="Main Navigation">
-        <ul class="nav-menu">
-          <li><a href="#problem" class="nav-link" data-i18n="navProblem">The Problem</a></li>
-          <li><a href="#design" class="nav-link" data-i18n="navDesign">Design</a></li>
-          <li><a href="#details" class="nav-link" data-i18n="navDetails">Details</a></li>
-          <li><a href="#construction" class="nav-link" data-i18n="navConstruction">Construction</a></li>
-          <li><a href="#materials" class="nav-link" data-i18n="navMaterials">Materials</a></li>
-          <li><a href="#faq" class="nav-link" data-i18n="navFaq">FAQ</a></li>
-        </ul>
-      </nav>
+    <!-- Modals -->
+    <dialog id="modal-legal" class="modal" aria-label="Aviso Legal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Aviso Legal</h3>
+                <button class="close-modal" aria-label="Cerrar modal" data-close="modal-legal">×</button>
+            </div>
+            <div class="modal-body">
+                <p>Bienvenido al sitio web de usable, parte de la ASOCIACIÓN ESTUDIANTIL JUNIOR NEXIO (en adelante NEXIO) con NIF G75579508 y domicilio en PS/ URIBITARTE, 6 48001 BILBAO (BIZKAIA). Contacto por correo en contact@team-nexio.com e inscrita en el Registro de Asociaciones de Bizkaia con el número AS/B/26060/2025.</p>
 
-      <div class="nav-actions">
-        <div class="lang-switch" role="group" aria-label="Language Selector">
-          <button type="button" class="lang-btn active" data-lang="en">EN</button>
-          <button type="button" class="lang-btn" data-lang="ko">한국어</button>
+                <h4>Propiedad Intelectual</h4>
+                <p>Los contenidos de este sitio web, textos, imágenes, sonidos, animaciones, etc., así como su diseño gráfico y su código fuente, están protegidos por la legislación española sobre derechos de propiedad intelectual e industrial a favor de las empresas que conforman NEXIO. Queda por tanto prohibida su reproducción, distribución o comunicación pública, total o parcial, sin la autorización expresa de NEXIO.</p>
+
+                <h4>Contenido web y enlaces</h4>
+                <p>En NEXIO no nos hacemos responsables del mal uso que se realice de los contenidos de nuestra página web, siendo exclusiva responsabilidad de la persona que accede a ellos o los utiliza. Tampoco asumimos ninguna responsabilidad por la información contenida en las páginas web de terceros a las que se pueda acceder por enlaces o buscadores desde este sitio web.</p>
+
+                <h4>Actualización y modificación de la página web</h4>
+                <p>NEXIO se reserva el derecho de modificar o eliminar, sin previo aviso, tanto la información contenida en su sitio web como su configuración y presentación, sin asumir ninguna responsabilidad por ello.</p>
+
+                <h4>Indicaciones sobre aspectos técnicos</h4>
+                <p>NEXIO no asume ninguna responsabilidad que se pueda derivar de problemas técnicos o fallos en los equipos informáticos que se produzcan durante la conexión a la red de Internet, así como de daños que pudieran ser causados por terceras personas mediante intromisiones ilegítimas fuera del control de NEXIO. También quedamos eximidos de toda responsabilidad por posibles daños y perjuicios que pueda sufrir el usuario a consecuencia de errores, defectos u omisiones en la información que facilitemos cuando proceda de fuentes ajenas a nosotros.</p>
+            </div>
         </div>
-        <a href="#preorder" class="btn btn-primary nav-cta" data-i18n="navPreorder">PRE-ORDER</a>
-        <button type="button" class="nav-toggle" aria-label="Toggle Menu">
-          <span></span>
-          <span></span>
-        </button>
-      </div>
+    </dialog>
+
+    <dialog id="modal-terms" class="modal" aria-label="Política de Privacidad">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Política de Privacidad</h3>
+                <button class="close-modal" aria-label="Cerrar modal" data-close="modal-terms">×</button>
+            </div>
+            <div class="modal-body">
+                <h4>Identificación del responsable del tratamiento:</h4>
+                <p>Asociación Estudiantil Junior Empresa NEXIO (en adelante "NEXIO") con NIF G75579508 y domicilio en Paseo Uribitarte 6, 48001 Bilbao (Bizkaia). Contacto: contact@team-nexio.com</p>
+
+                <h4>¿Quién es responsable del tratamiento de sus datos?</h4>
+                <p>Esta política de privacidad se aplica a todos los datos personales que el interesado proporcione a NEXIO, así como a cualquier persona física interesada en las actividades y servicios que NEXIO ofrece a través de sus páginas web y de cualquier otro medio de comunicación. El propósito de la Política de Privacidad de NEXIO es dar transparencia a la información sobre cómo procesamos sus datos personales en cumplimiento con la normativa actual de protección de datos.</p>
+
+                <h4>¿Con qué finalidad tratamos sus datos personales y con qué legitimación?</h4>
+                <p>NEXIO cuenta con un Registro de Actividades de Tratamiento donde se detallan cada uno de los siguientes tratamientos realizados como responsable del tratamiento:</p>
+                <div class="table-responsive">
+                    <table class="legal-table">
+                        <thead>
+                            <tr>
+                                <th>TRATAMIENTO</th>
+                                <th>FINALIDAD</th>
+                                <th>BASE LEGÍTIMA</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>MIEMBROS</td>
+                                <td>Gestión de datos personales de miembros</td>
+                                <td>Art. 6.1 b) Ejecución de contrato</td>
+                            </tr>
+                            <tr>
+                                <td>PERSONAS DE CONTACTO</td>
+                                <td>Gestión de base de datos de contactos</td>
+                                <td>Art. 6.1 f) Interés legítimo</td>
+                            </tr>
+                            <tr>
+                                <td>EVENTOS</td>
+                                <td>Gestión de participantes</td>
+                                <td>Art. 6.1 a) Consentimiento / Art. 6.1 f) Interés legítimo</td>
+                            </tr>
+                            <tr>
+                                <td>CONTABILIDAD</td>
+                                <td>Gestión administrativa</td>
+                                <td>Art. 6.1 b) Ejecución de contrato</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h4>¿Cuánto tiempo conservamos sus datos personales?</h4>
+                <p>NEXIO conservará los datos de los interesados durante su relación con la organización y posteriormente, de acuerdo con lo dispuesto en la normativa de archivo y documentación.</p>
+
+                <h4>¿Quién tiene acceso a sus datos personales?</h4>
+                <p>NEXIO podrá realizar cesiones o comunicaciones de datos personales con el fin de cumplir sus obligaciones con las Administraciones Públicas.</p>
+
+                <h4>¿Cuáles son los derechos de los afectados?</h4>
+                <p>Derecho de acceso, rectificación, supresión, limitación, oposición y portabilidad. Dichos derechos podrán ser ejercidos gratuitamente mediante solicitud escrita dirigida a nexiocoop@gmail.com.</p>
+
+                <h4>Baja de comunicaciones comerciales</h4>
+                <p>El interesado tiene derecho a revocar su consentimiento en cualquier momento a través del enlace que figura en cada comunicación o mediante declaración a contact@team-nexio.com.</p>
+
+                <h4>¿Qué medidas de seguridad tenemos implementadas?</h4>
+                <p>NEXIO adopta las medidas necesarias para evitar la alteración, pérdida, tratamiento o acceso no autorizado, de acuerdo con la normativa aplicable.</p>
+
+                <h4>Modificación de la Política de Privacidad</h4>
+                <p>NEXIO podrá modificar su Política de Privacidad de acuerdo con la legislación aplicable en cualquier momento.</p>
+
+                <p><em>Última actualización: 27 de marzo de 2025.</em></p>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog id="modal-cookies" class="modal" aria-label="Política de Cookies">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Política de Cookies</h3>
+                <button class="close-modal" aria-label="Cerrar modal" data-close="modal-cookies">×</button>
+            </div>
+            <div class="modal-body">
+                <p>La ASOCIACIÓN ESTUDIANTIL JUNIOR EMPRESA Nexio (en adelante, Nexio) desea informarle sobre el uso de cookies en sus sitios web.</p>
+                <h4>Cookies exentas de consentimiento</h4>
+                <p>Ciertas cookies técnicas que sirven para la comunicación o para servicios específicos solicitados están exentas de los requisitos de consentimiento explícito en virtud del Art. 22.2 de la Ley 34/2002.</p>
+                <h4>Cómo modificar la configuración</h4>
+                <p>Puede restringir, bloquear o eliminar las cookies a través de la configuración de su navegador (Chrome, Firefox, Safari, Edge).</p>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Aviso de cookies">
+        <div class="container cookie-content">
+            <p>Utilizamos cookies para mejorar su experiencia en nuestro sitio. Al continuar usando nuestro sitio, acepta nuestra <a href="#" data-open-modal="modal-cookies">Política de Cookies</a>.</p>
+            <div class="cookie-actions">
+                <button id="accept-cookies" class="btn btn-primary">Aceptar</button>
+            </div>
+        </div>
     </div>
-  </header>
 
-  <main id="main-content">
-    <!-- 1. HERO SECTION -->
-    <section id="hero" class="hero-section" aria-label="Hero Introduction">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="status-badge hero-status-pill">
-            <span class="status-indicator"></span>
-            <span data-i18n="statusBadge">PRE-PRODUCTION • LIMITED FIRST BATCH</span>
-          </div>
-          
-          <span class="hero-brand-eyebrow" data-i18n="heroEyebrow">AUTOMOTIVE ACCESSORIES</span>
-          
-          <h1 class="hero-statement">
-            <span data-i18n="heroStatement1">Preserve the design.</span>
-            <span data-i18n="heroStatement2">Protect your car.</span>
-          </h1>
-
-          <p class="hero-tagline" data-i18n="heroTagline">
-            Protection without compromising design.
-          </p>
-
-          <p class="hero-desc" data-i18n="heroDesc">
-            An understated door protector designed to help protect your car without looking like an aftermarket accessory.
-          </p>
-
-          <div class="hero-product-meta">
-            <div class="meta-item">
-              <span class="meta-label">Product Concept</span>
-              <span class="meta-val" data-i18n="heroProductLabel">PRESÉ Door Guard</span>
-            </div>
-            <div class="meta-divider"></div>
-            <div class="meta-item">
-              <span class="meta-label">First Batch Target</span>
-              <span class="meta-val">₩49,900</span>
-            </div>
-          </div>
-
-          <div class="hero-actions">
-            <a href="#preorder" class="btn btn-primary" data-i18n="heroCtaPreorder">PRE-ORDER</a>
-            <a href="#design" class="btn btn-secondary" data-i18n="heroCtaDesign">DISCOVER THE DESIGN</a>
-          </div>
-
-          <div class="prototype-notice-banner">
-            <span class="notice-icon">ℹ</span>
-            <p data-i18n="heroPrototypeNote">
-              Final material, durability, construction and performance specifications are currently being validated through prototype testing.
-            </p>
-          </div>
-        </div>
-
-        <div class="hero-visual-wrapper">
-          <div class="hero-visual-card">
-            <img src="assets/hero-installed-black.png" alt="PRESÉ Door Guard installed on luxury black vehicle door edge" class="hero-main-img" width="540" height="675">
-            <div class="hero-visual-overlay">
-              <div class="hero-visual-caption">
-                <strong>PRESÉ Slim Concept</strong>
-                <span>Installed on door edge contour</span>
-              </div>
-              <span class="hero-visual-tag">Prototype Concept</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2. THE PROBLEM -->
-    <section id="problem" class="problem-section" aria-label="The Problem">
-      <div class="container">
-        <div class="section-header-centered">
-          <span class="section-label" data-i18n="problemEyebrow">THE PROBLEM</span>
-          <h2 class="section-title" data-i18n="problemTitle">Your car deserves better than this.</h2>
-          <p class="section-subtitle" data-i18n="problemSubtitle">
-            Most door protectors solve the problem of protection. Few consider the design of the car they're protecting.
-          </p>
-        </div>
-
-        <div class="comparison-grid">
-          <!-- Conventional Product -->
-          <div class="comparison-card flawed">
-            <div class="comparison-image-container">
-              <img src="assets/conventional-sponge.png" alt="Conventional blue foam door protector on car door" class="comparison-img">
-              <span class="comparison-badge badge-negative">CONVENTIONAL</span>
-            </div>
-            <div class="comparison-body">
-              <h3 class="comparison-title" data-i18n="conventionalTitle">Conventional Door Protector</h3>
-              <ul class="comparison-trait-list">
-                <li class="trait-item negative">
-                  <span class="trait-icon">✕</span>
-                  <span data-i18n="conventional1">Bulky and visually distracting</span>
-                </li>
-                <li class="trait-item negative">
-                  <span class="trait-icon">✕</span>
-                  <span data-i18n="conventional2">Generic blue/pink foam sponges</span>
-                </li>
-                <li class="trait-item negative">
-                  <span class="trait-icon">✕</span>
-                  <span data-i18n="conventional3">Clearly aftermarket appearance</span>
-                </li>
-                <li class="trait-item negative">
-                  <span class="trait-icon">✕</span>
-                  <span data-i18n="conventional4">Disrupts vehicle contour lines</span>
-                </li>
-              </ul>
-              <p class="comparison-summary">
-                Functional for everyday parking, but degrades the refined silhouette of premium automotive styling.
-              </p>
-            </div>
-          </div>
-
-          <!-- PRESÉ Solution -->
-          <div class="comparison-card solution">
-            <div class="comparison-image-container">
-              <img src="assets/hero-door-installed-clean.png" alt="PRESÉ Door Guard seamlessly integrated along luxury car door edge" class="comparison-img">
-              <span class="comparison-badge badge-positive">PRESÉ DESIGN</span>
-            </div>
-            <div class="comparison-body">
-              <h3 class="comparison-title" data-i18n="preseCardTitle">PRESÉ Door Guard</h3>
-              <ul class="comparison-trait-list">
-                <li class="trait-item positive">
-                  <span class="trait-icon">✓</span>
-                  <span data-i18n="prese1">Ultra-slim low profile form</span>
-                </li>
-                <li class="trait-item positive">
-                  <span class="trait-icon">✓</span>
-                  <span data-i18n="prese2">Automotive synthetic leather finish</span>
-                </li>
-                <li class="trait-item positive">
-                  <span class="trait-icon">✓</span>
-                  <span data-i18n="prese3">Seamlessly integrated appearance</span>
-                </li>
-                <li class="trait-item positive">
-                  <span class="trait-icon">✓</span>
-                  <span data-i18n="prese4">Follows vehicle character lines</span>
-                </li>
-              </ul>
-              <p class="comparison-summary">
-                Engineered to look like an intentional OEM design element rather than a bolted-on add-on.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="problem-core-statement">
-          <h3 data-i18n="coreStatement1">Most door protectors solve the problem of protection.</h3>
-          <p data-i18n="coreStatement2">Few consider the design of the car they're protecting.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. THE PRESÉ DESIGN -->
-    <section id="design" class="design-section" aria-label="The PRESÉ Design">
-      <div class="container">
-        <div class="design-intro-grid">
-          <div>
-            <span class="section-label" data-i18n="designEyebrow">THE DESIGN</span>
-            <h2 class="section-title" data-i18n="designTitle">Designed to belong.</h2>
-          </div>
-          <div>
-            <p class="section-subtitle" data-i18n="designDesc">
-              Instead of adding another visible accessory to your car, PRESÉ is designed to follow its lines, proportions and character.
-            </p>
-          </div>
-        </div>
-
-        <div class="gallery-grid">
-          <!-- Featured Vehicle Installation -->
-          <div class="gallery-card col-8">
-            <img src="assets/hero-installed-silver.png" alt="PRESÉ Door Guard installed along silver sedan door edge" class="gallery-img">
-            <div class="gallery-overlay">
-              <h3 class="gallery-title">Vehicle Integration</h3>
-              <p class="gallery-desc">Contoured to seamlessly trace the door perimeter.</p>
-            </div>
-          </div>
-
-          <!-- Standalone Product -->
-          <div class="gallery-card col-4">
-            <img src="assets/product-floating-slim.png" alt="PRESÉ Door Guard standalone angled profile" class="gallery-img">
-            <div class="gallery-overlay">
-              <h3 class="gallery-title">The Slim Form</h3>
-              <p class="gallery-desc">Aerodynamic curvature with zero unnecessary bulk.</p>
-            </div>
-          </div>
-
-          <!-- Detail 1: P Monogram -->
-          <div class="gallery-card col-4-short">
-            <img src="assets/detail-p-monogram.png" alt="Close-up of debossed PRESÉ P monogram on black leather" class="gallery-img">
-            <div class="gallery-overlay">
-              <h3 class="gallery-title">Debossed Signature</h3>
-              <p class="gallery-desc">Discreet script monogram detail.</p>
-            </div>
-          </div>
-
-          <!-- Detail 2: Edge Profile -->
-          <div class="gallery-card col-4-short">
-            <img src="assets/detail-edge-profile.png" alt="Side profile edge showing thin cross-section" class="gallery-img">
-            <div class="gallery-overlay">
-              <h3 class="gallery-title">Low Profile Edge</h3>
-              <p class="gallery-desc">Tapered bevel for seamless door clearance.</p>
-            </div>
-          </div>
-
-          <!-- Detail 3: Leather Texture -->
-          <div class="gallery-card col-4-short">
-            <img src="assets/detail-leather-grain.png" alt="Macro view of automotive-grade synthetic leather grain" class="gallery-img">
-            <div class="gallery-overlay">
-              <h3 class="gallery-title">Automotive Texture</h3>
-              <p class="gallery-desc">Tactile leather-touch synthetic exterior.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. PRODUCT DETAILS & 4 PRINCIPLES -->
-    <section id="details" class="details-section" aria-label="Product Details">
-      <div class="container">
-        <div class="section-header-centered">
-          <span class="section-label" data-i18n="detailsEyebrow">DESIGN PRINCIPLES</span>
-          <h2 class="section-title" data-i18n="detailsTitle">Considered in every dimension.</h2>
-          <p class="section-subtitle">
-            Every millimeter is being engineered to satisfy the aesthetic standards of luxury vehicle owners.
-          </p>
-        </div>
-
-        <div class="principles-grid">
-          <div class="principle-card">
-            <span class="principle-num">01 / FORM</span>
-            <h3 class="principle-title" data-i18n="p1Title">LOW-PROFILE FORM</h3>
-            <p class="principle-desc" data-i18n="p1Desc">
-              Designed to minimize visual bulk and maintain the natural silhouette of the vehicle door.
-            </p>
-          </div>
-
-          <div class="principle-card">
-            <span class="principle-num">02 / MATERIAL</span>
-            <h3 class="principle-title" data-i18n="p2Title">AUTOMOTIVE MATERIALS</h3>
-            <p class="principle-desc" data-i18n="p2Desc">
-              Developed with premium automotive aesthetics in mind, harmonizing with luxury vehicle finishes.
-            </p>
-          </div>
-
-          <div class="principle-card">
-            <span class="principle-num">03 / STRUCTURE</span>
-            <h3 class="principle-title" data-i18n="p3Title">IMPACT ABSORPTION</h3>
-            <p class="principle-desc" data-i18n="p3Desc">
-              A layered construction intended to help absorb everyday parking impacts without distortion.
-            </p>
-          </div>
-
-          <div class="principle-card">
-            <span class="principle-num">04 / USE</span>
-            <h3 class="principle-title" data-i18n="p4Title">EVERYDAY REFINEMENT</h3>
-            <p class="principle-desc" data-i18n="p4Desc">
-              Engineered for practical everyday automotive use in demanding parking environments.
-            </p>
-          </div>
-        </div>
-
-        <!-- Spotlight Specifications Box -->
-        <div class="details-product-spotlight">
-          <div class="spotlight-visual">
-            <img src="assets/product-floating-clean.png" alt="PRESÉ Door Guard profile view" width="320">
-          </div>
-          <div class="spotlight-content">
-            <div class="spec-list">
-              <div class="spec-item">
-                <span class="spec-key">Product Line</span>
-                <span class="spec-val">PRESÉ Door Guard (Slim Concept)</span>
-              </div>
-              <div class="spec-item">
-                <span class="spec-key">Target Compatibility</span>
-                <span class="spec-val">Mercedes-Benz, BMW, Genesis, Audi, Volvo, Lexus</span>
-              </div>
-              <div class="spec-item">
-                <span class="spec-key">Surface Material</span>
-                <span class="spec-val">Automotive-grade synthetic leather</span>
-              </div>
-              <div class="spec-item">
-                <span class="spec-key">Internal Core</span>
-                <span class="spec-val">Cushioning foam + structural composite</span>
-              </div>
-              <div class="spec-item">
-                <span class="spec-key">Mounting</span>
-                <span class="spec-val">Paint-safe automotive adhesive tape</span>
-              </div>
-            </div>
-            <p class="prototype-disclaimer-note" data-i18n="detailsDisclaimer">
-              * Final specifications and performance are subject to prototype testing.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. CONSTRUCTION (EXPLODED VIEW) -->
-    <section id="construction" class="construction-section" aria-label="Internal Construction">
-      <div class="container">
-        <div class="construction-grid">
-          <div class="construction-visual-block">
-            <img src="assets/construction-diagram-clean.png" alt="Exploded 4-layer 3D construction diagram of PRESÉ Door Guard" class="construction-img">
-            <span class="status-badge" style="margin-top: 24px;">4-LAYER ARCHITECTURE</span>
-          </div>
-
-          <div class="construction-text-block">
-            <span class="section-label" data-i18n="constructionEyebrow">CONSTRUCTION</span>
-            <h2 class="section-title" data-i18n="constructionTitle">Built from the inside out.</h2>
-            <p class="section-subtitle" data-i18n="constructionDesc">
-              The visible surface is only the beginning. PRESÉ is being developed around a layered construction designed to combine premium aesthetics with practical protection.
-            </p>
-
-            <div class="construction-layers-list">
-              <div class="layer-card">
-                <div class="layer-badge-num">1</div>
-                <div class="layer-info">
-                  <h3 class="layer-title" data-i18n="layer1Title">1. Premium Synthetic Leather</h3>
-                  <p class="layer-desc" data-i18n="layer1Desc">Automotive-grade surface with subtle embossed PRESÉ monogram.</p>
-                </div>
-              </div>
-
-              <div class="layer-card">
-                <div class="layer-badge-num">2</div>
-                <div class="layer-info">
-                  <h3 class="layer-title" data-i18n="layer2Title">2. Soft Cushioning Foam</h3>
-                  <p class="layer-desc" data-i18n="layer2Desc">Resilient cushioning layer engineered for everyday door strike impact absorption.</p>
-                </div>
-              </div>
-
-              <div class="layer-card">
-                <div class="layer-badge-num">3</div>
-                <div class="layer-info">
-                  <h3 class="layer-title" data-i18n="layer3Title">3. Rigid Core Matrix</h3>
-                  <p class="layer-desc" data-i18n="layer3Desc">Structural composite core providing contour stability and deflection resistance.</p>
-                </div>
-              </div>
-
-              <div class="layer-card">
-                <div class="layer-badge-num">4</div>
-                <div class="layer-info">
-                  <h3 class="layer-title" data-i18n="layer4Title">4. Automotive Adhesive</h3>
-                  <p class="layer-desc" data-i18n="layer4Desc">Paint-safe, durable automotive-grade mounting bond.</p>
-                </div>
-              </div>
-            </div>
-
-            <p class="prototype-disclaimer-note" style="margin-top: 20px;" data-i18n="constructionDisclaimer">
-              Final construction and material specifications are subject to prototype validation.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. MATERIALS & SWATCHES -->
-    <section id="materials" class="materials-section" aria-label="Materials and Swatches">
-      <div class="container">
-        <div class="section-header-centered">
-          <span class="section-label" data-i18n="materialsEyebrow">FINISHES & TEXTURES</span>
-          <h2 class="section-title" data-i18n="materialsTitle">Curated automotive palette.</h2>
-          <p class="section-subtitle">
-            Crafted to harmonize with premium automotive body paints and exterior trim.
-          </p>
-        </div>
-
-        <div class="materials-grid">
-          <!-- Swatch 1: Obsidian Black -->
-          <div class="material-card active-concept">
-            <div class="material-preview-box">
-              <img src="assets/detail-p-monogram.png" alt="Black synthetic leather swatch" class="material-img">
-              <span class="material-status-badge badge-active-concept" data-i18n="mat1Badge">CURRENT CONCEPT</span>
-            </div>
-            <div class="material-body">
-              <div class="material-swatch-row">
-                <span class="swatch-circle black"></span>
-                <h3 class="material-title" data-i18n="mat1Title">Obsidian Black</h3>
-              </div>
-              <p class="material-desc" data-i18n="mat1Desc">
-                Understated matte black synthetic leather with debossed script monogram. Our primary validation reference.
-              </p>
-              <span class="material-footer-note">Initial launch focus finish</span>
-            </div>
-          </div>
-
-          <!-- Swatch 2: Graphite Grey -->
-          <div class="material-card">
-            <div class="material-preview-box">
-              <img src="assets/concept-curve-car.png" alt="Graphite grey door guard concept" class="material-img">
-              <span class="material-status-badge badge-future-concept" data-i18n="mat2Badge">SECONDARY CONCEPT</span>
-            </div>
-            <div class="material-body">
-              <div class="material-swatch-row">
-                <span class="swatch-circle graphite"></span>
-                <h3 class="material-title" data-i18n="mat2Title">Graphite Grey</h3>
-              </div>
-              <p class="material-desc" data-i18n="mat2Desc">
-                Monochrome charcoal tone complementing dark metallic vehicle paintwork and shadowline trim.
-              </p>
-              <span class="material-footer-note">Planned for subsequent evaluation</span>
-            </div>
-          </div>
-
-          <!-- Swatch 3: Taupe / Cognac -->
-          <div class="material-card">
-            <div class="material-preview-box">
-              <img src="assets/concept-stripe-car.png" alt="Taupe and cognac finish exploration" class="material-img">
-              <span class="material-status-badge badge-future-concept" data-i18n="mat3Badge">FUTURE FINISH</span>
-            </div>
-            <div class="material-body">
-              <div class="material-swatch-row">
-                <span class="swatch-circle taupe"></span>
-                <h3 class="material-title" data-i18n="mat3Title">Taupe / Cognac</h3>
-              </div>
-              <p class="material-desc" data-i18n="mat3Desc">
-                Warm leather tone inspired by bespoke luxury automotive cabin appointments and executive sedans.
-              </p>
-              <span class="material-footer-note">Concept study stage</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="materials-disclaimer-box">
-          <p data-i18n="materialsNote">
-            Final material selection will be based on appearance, durability, weather resistance and long-term automotive use.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. WHY PRESÉ -->
-    <section id="why" class="why-section" aria-label="Why PRESÉ">
-      <div class="container">
-        <div class="section-header-centered">
-          <span class="section-label" data-i18n="whyEyebrow">PHILOSOPHY</span>
-          <h2 class="section-title" data-i18n="whyTitle">Why PRESÉ.</h2>
-          <p class="section-subtitle">
-            Three principles guiding the development of our flagship automotive protector.
-          </p>
-        </div>
-
-        <div class="why-grid">
-          <div class="why-card">
-            <span class="why-pillar" data-i18n="why1Pillar">PROTECT</span>
-            <h3 class="why-title">Practical security.</h3>
-            <p class="why-desc" data-i18n="why1Desc">
-              Designed to help protect vulnerable door areas against everyday minor dings and door strikes in crowded parking garages.
-            </p>
-          </div>
-
-          <div class="why-card">
-            <span class="why-pillar" data-i18n="why2Pillar">PRESERVE</span>
-            <h3 class="why-title">Aesthetic reverence.</h3>
-            <p class="why-desc" data-i18n="why2Desc">
-              Designed to respect the original lines, reflection curves, and elegance crafted by the vehicle's designers.
-            </p>
-          </div>
-
-          <div class="why-card">
-            <span class="why-pillar" data-i18n="why3Pillar">REFINE</span>
-            <h3 class="why-title">Automotive craftsmanship.</h3>
-            <p class="why-desc" data-i18n="why3Desc">
-              A premium, tactile design object crafted from considered materials instead of disposable, generic blue foam sponges.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8 & 9. PRE-ORDER & VALIDATION FORM -->
-    <section id="preorder" class="preorder-section" aria-label="Pre-Order Validation">
-      <div class="container">
-        <div class="preorder-layout">
-          <!-- Left Column: Pre-order Overview & Value -->
-          <div class="preorder-overview">
-            <span class="section-label" data-i18n="preorderEyebrow">VALIDATION & PRE-ORDER</span>
-            <h2 class="section-title" data-i18n="preorderTitle">Be among the first.</h2>
-            <p class="section-subtitle" data-i18n="preorderDesc">
-              PRESÉ is currently in prototype development. We're opening a limited first-batch pre-order to validate demand before moving into production.
-            </p>
-
-            <div class="preorder-card-box">
-              <div class="price-display-large">
-                <span class="price-main">₩49,900</span>
-                <span class="price-unit" data-i18n="preorderSet">/ 1 Set (4 Pieces)</span>
-              </div>
-
-              <ul class="preorder-value-list">
-                <li class="preorder-val-item">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Priority access to Batch 01 production queue</span>
-                </li>
-                <li class="preorder-val-item">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Pre-production founder tier pricing (Target MSRP ₩69,000)</span>
-                </li>
-                <li class="preorder-val-item">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>No payment charged today</span>
-                </li>
-              </ul>
-
-              <div class="production-timeline-card">
-                <div class="timeline-header" data-i18n="timelineHead">Expected Production</div>
-                <div style="font-weight: 700; color: var(--text-primary); margin-bottom: 6px;" data-i18n="timelineVal">TO BE CONFIRMED</div>
-                <p data-i18n="timelineDesc">
-                  Production and delivery timing will be confirmed after prototype and manufacturing validation.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right Column: Intent Form & Success Receipt -->
-          <div class="preorder-form-container">
-            <div class="form-header-badge">
-              <h3 class="form-header-title" data-i18n="formHeader">Reserve Your Set</h3>
-              <span class="status-badge" data-i18n="formBadge">NO IMMEDIATE CHARGE</span>
-            </div>
-
-            <!-- Active Form -->
-            <form id="preorderForm" novalidate>
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="name" class="form-label">
-                    <span data-i18n="labelName">Full Name</span>
-                    <span class="required-dot">*</span>
-                  </label>
-                  <input type="text" id="name" class="form-input" placeholder="James Miller" required>
-                </div>
-
-                <div class="form-group">
-                  <label for="email" class="form-label">
-                    <span data-i18n="labelEmail">Email Address</span>
-                    <span class="required-dot">*</span>
-                  </label>
-                  <input type="email" id="email" class="form-input" placeholder="james@example.com" required>
-                </div>
-              </div>
-
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="phone" class="form-label">
-                    <span data-i18n="labelPhone">Phone Number</span>
-                    <span class="required-dot">*</span>
-                  </label>
-                  <input type="tel" id="phone" class="form-input" placeholder="+82 10 1234 5678" required>
-                </div>
-
-                <div class="form-group">
-                  <label for="carBrand" class="form-label">
-                    <span data-i18n="labelBrand">Vehicle Brand</span>
-                    <span class="required-dot">*</span>
-                  </label>
-                  <select id="carBrand" class="form-select" required>
-                    <option value="" disabled selected>Select Manufacturer</option>
-                    <option value="Genesis">Genesis (제네시스)</option>
-                    <option value="Mercedes-Benz">Mercedes-Benz (메르세데스-벤츠)</option>
-                    <option value="BMW">BMW (비엠더블유)</option>
-                    <option value="Audi">Audi (아우디)</option>
-                    <option value="Volvo">Volvo (볼보)</option>
-                    <option value="Lexus">Lexus (렉서스)</option>
-                    <option value="Porsche">Porsche (포르쉐)</option>
-                    <option value="Tesla">Tesla (테슬라)</option>
-                    <option value="Hyundai">Hyundai (현대)</option>
-                    <option value="Kia">Kia (기아)</option>
-                    <option value="Other">Other Premium Brand</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="carModel" class="form-label">
-                    <span data-i18n="labelModel">Vehicle Model</span>
-                    <span class="required-dot">*</span>
-                  </label>
-                  <input type="text" id="carModel" class="form-input" placeholder="E-Class, 5 Series, G80, etc." required>
-                </div>
-
-                <div class="form-group">
-                  <label for="colorPref" class="form-label">
-                    <span data-i18n="labelColor">Color Finish</span>
-                    <span class="required-dot">*</span>
-                  </label>
-                  <select id="colorPref" class="form-select" required>
-                    <option value="Obsidian Black (Current Concept)" selected>Obsidian Black (Current Concept)</option>
-                    <option value="Graphite Grey (Concept)">Graphite Grey (Concept)</option>
-                    <option value="Taupe / Cognac (Future Study)">Taupe / Cognac (Future Study)</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="quantity" class="form-label">
-                  <span data-i18n="labelQty">Quantity</span>
-                  <span class="required-dot">*</span>
-                </label>
-                <select id="quantity" class="form-select" required>
-                  <option value="1" selected>1 Set (4 door guards) — ₩49,900</option>
-                  <option value="2">2 Sets (8 door guards) — ₩99,800</option>
-                </select>
-              </div>
-
-              <label class="form-checkbox-group">
-                <input type="checkbox" id="receiveUpdates" checked>
-                <span class="form-checkbox-label" data-i18n="optUpdates">
-                  I'd like to receive updates about the first production batch.
-                </span>
-              </label>
-
-              <!-- Payment Gateway Architecture Mock -->
-              <div class="payment-gateway-mock">
-                <span>Payment gateway integration prepared:</span>
-                <div class="payment-badges">
-                  <span class="pay-badge">Toss Payments</span>
-                  <span class="pay-badge">Stripe</span>
-                </div>
-              </div>
-
-              <button type="submit" class="btn btn-primary btn-submit-preorder" data-i18n="preorderCta">
-                RESERVE MY PRESÉ
-              </button>
-
-              <p class="form-no-charge-note" data-i18n="formDisclaimer">
-                No payment is charged today. This is an early pre-production reservation to validate demand and reserve your place in the first batch.
-              </p>
-            </form>
-
-            <!-- Success State Receipt Card -->
-            <div id="successCard" class="reservation-success-card">
-              <div class="success-icon-badge">✓</div>
-              <h3 class="success-title">Reservation Confirmed</h3>
-              <p class="success-subtitle">
-                Thank you for reserving your PRESÉ Door Guard. You are now placed in the Batch 01 priority queue.
-              </p>
-
-              <div class="reservation-receipt-box">
-                <div class="receipt-row">
-                  <span class="receipt-key">Reservation ID</span>
-                  <span class="receipt-val" id="receiptId">PRESE-2026-XXXX</span>
-                </div>
-                <div class="receipt-row">
-                  <span class="receipt-key">Customer</span>
-                  <span class="receipt-val" id="receiptName">-</span>
-                </div>
-                <div class="receipt-row">
-                  <span class="receipt-key">Vehicle</span>
-                  <span class="receipt-val" id="receiptCar">-</span>
-                </div>
-                <div class="receipt-row">
-                  <span class="receipt-key">Finish Selected</span>
-                  <span class="receipt-val" id="receiptFinish">-</span>
-                </div>
-                <div class="receipt-row">
-                  <span class="receipt-key">Quantity</span>
-                  <span class="receipt-val" id="receiptQty">-</span>
-                </div>
-                <div class="receipt-row">
-                  <span class="receipt-key">Target Price</span>
-                  <span class="receipt-val" id="receiptTotal">-</span>
-                </div>
-              </div>
-
-              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">
-                We will email you as soon as prototype tooling is finalized and manufacturing schedules are confirmed.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 10. FAQ ACCORDION -->
-    <section id="faq" class="faq-section" aria-label="Frequently Asked Questions">
-      <div class="container">
-        <div class="section-header-centered">
-          <span class="section-label" data-i18n="faqEyebrow">FREQUENTLY ASKED QUESTIONS</span>
-          <h2 class="section-title" data-i18n="faqTitle">Clarity and transparency.</h2>
-          <p class="section-subtitle">
-            Essential facts about the PRESÉ development process, production milestones, and preorder policy.
-          </p>
-        </div>
-
-        <div class="faq-accordion-wrapper">
-          <!-- Question 1 -->
-          <div class="faq-item">
-            <button class="faq-trigger" aria-expanded="false">
-              <span>Is PRESÉ already in production?</span>
-              <span class="faq-icon-arrow">↓</span>
-            </button>
-            <div class="faq-content">
-              <p>
-                Not yet. PRESÉ is currently in prototype and validation. We're using the first pre-order batch to validate demand before moving into production.
-              </p>
-            </div>
-          </div>
-
-          <!-- Question 2 -->
-          <div class="faq-item">
-            <button class="faq-trigger" aria-expanded="false">
-              <span>When will I receive it?</span>
-              <span class="faq-icon-arrow">↓</span>
-            </button>
-            <div class="faq-content">
-              <p>
-                Production and delivery timing will be confirmed after the prototype and manufacturing process are validated.
-              </p>
-            </div>
-          </div>
-
-          <!-- Question 3 -->
-          <div class="faq-item">
-            <button class="faq-trigger" aria-expanded="false">
-              <span>What cars is it compatible with?</span>
-              <span class="faq-icon-arrow">↓</span>
-            </button>
-            <div class="faq-content">
-              <p>
-                The first version is being developed for common premium vehicles. Final compatibility will be confirmed during prototype testing.
-              </p>
-            </div>
-          </div>
-
-          <!-- Question 4 -->
-          <div class="faq-item">
-            <button class="faq-trigger" aria-expanded="false">
-              <span>Why is it more expensive than normal door protectors?</span>
-              <span class="faq-icon-arrow">↓</span>
-            </button>
-            <div class="faq-content">
-              <p>
-                PRESÉ is designed as a premium automotive accessory, combining a refined appearance with a more considered construction rather than focusing only on low-cost protection.
-              </p>
-            </div>
-          </div>
-
-          <!-- Question 5 -->
-          <div class="faq-item">
-            <button class="faq-trigger" aria-expanded="false">
-              <span>Can I cancel my preorder?</span>
-              <span class="faq-icon-arrow">↓</span>
-            </button>
-            <div class="faq-content">
-              <p>
-                Yes. Because no payment is collected today, your reservation carries zero financial obligation. A clear cancellation and refund policy will be established once the payment system is connected for final batch production.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 11. FINAL CTA -->
-    <section class="final-cta-section" aria-label="Closing Call to Action">
-      <div class="container final-cta-container">
-        <span class="final-brand" data-i18n="finalBrand">PRESÉ</span>
-        
-        <h2 class="final-statement" data-i18n="finalStatement">
-          Preserve the design. Protect your car.
-        </h2>
-
-        <p class="final-tagline" data-i18n="finalTagline">
-          Protection without compromising design.
-        </p>
-
-        <div class="final-cta-actions">
-          <a href="#preorder" class="btn btn-primary" data-i18n="finalCta">PRE-ORDER</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="site-footer" role="contentinfo">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand-col">
-          <div class="footer-logo">PRESÉ</div>
-          <div class="footer-sub">Door Guard</div>
-        </div>
-
-        <div class="footer-links-col">
-          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a>
-          <a href="mailto:contact@prese-official.com" class="footer-link">Contact</a>
-          <a href="#preorder" class="footer-link" data-i18n="navPreorder">Pre-order</a>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p class="footer-prototype-statement" data-i18n="footerStatus">
-          PRESÉ is currently in prototype development. Final material, durability, construction and performance specifications are subject to prototype validation.
-        </p>
-        <p class="footer-copyright">
-          &copy; 2026 PRESÉ Automotive Design Studio. All rights reserved.
-        </p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rethinking Disability 2027 | Accessibility Conference · Seoul</title>
+<meta name="description" content="Rethinking Disability: Europe meets Korea. An accessibility conference on 11 May 2027 at HeyGround Seoul, by Usable and Muui.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Rethinking Disability visual guidelines */
+  --primary:#5920E8; --primary-dark:#35108F; --accent:#F07855; --accent-dark:#e0603b; --lavender:#E9E1FF;
+  --text:#17151C; --text-2:#3d3947; --muted:#5b5666; --bg:#F7F4EE; --bg-2:#ffffff; --line:#e6e0d6;
+  --r:20px; --font:'Inter','Noto Sans KR',system-ui,sans-serif; --head:'Manrope',var(--font);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{font-family:var(--font);color:var(--text);background:var(--bg);line-height:1.6;font-size:1.0625rem}
+h1,h2,h3{font-family:var(--head);line-height:1.15}
+a{color:var(--primary)}
+img{max-width:100%;display:block}
+.container{width:min(1140px,100% - 2.5rem);margin-inline:auto}
+:focus-visible{outline:3px solid var(--primary-dark);outline-offset:3px;border-radius:4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:absolute;left:1rem;top:-100px;background:var(--primary-dark);color:#fff;padding:.75rem 1rem;border-radius:8px;font-weight:700;z-index:100}
+.skip-link:focus{top:1rem}
+
+/* Header */
+.header{position:sticky;top:0;z-index:50;background:rgba(247,244,238,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-family:var(--head);font-weight:800;font-size:1.35rem;color:var(--primary);text-decoration:none}
+.logo img{height:32px;width:auto}
+.logo .dot{color:var(--accent)}
+.back{font-size:.9rem;font-weight:600;color:var(--text-2);text-decoration:none}
+.back:hover{color:var(--primary)}
+.nav ul{display:flex;gap:1.5rem;list-style:none}
+.nav ul a{color:var(--text-2);text-decoration:none;font-weight:500}
+.nav ul a:hover{color:var(--primary)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.8rem 1.4rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem;font-family:var(--font)}
+.btn-primary{background:var(--accent);color:var(--text)}
+.btn-primary:hover{background:var(--accent-dark)}
+.btn-outline{border-color:#fff;color:#fff}
+.btn-outline:hover{background:rgba(255,255,255,.12)}
+.btn-dark{background:var(--primary);color:#fff}
+.btn-dark:hover{background:var(--primary-dark)}
+@media (max-width:860px){.nav ul{display:none}}
+
+/* Hero */
+.hero{background:var(--primary);color:#F7F4EE;padding:4.5rem 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.photo{border-radius:24px;width:100%;height:100%;object-fit:cover}
+.hero .photo{aspect-ratio:4/3.2;box-shadow:0 20px 50px rgba(23,21,28,.3)}
+.eyebrow{display:inline-block;background:var(--bg);color:var(--primary-dark);font-weight:700;font-size:.85rem;padding:.35rem .9rem;border-radius:999px;margin-bottom:1.25rem;letter-spacing:.02em}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:800;max-width:14ch}
+.hero h1 span{color:#fff}
+.core{font-family:var(--head);font-weight:700;color:var(--lavender);margin-top:.5rem;font-size:1.15rem}
+.hero p.lead{font-size:1.25rem;max-width:52ch;margin:1.25rem 0 2rem;color:#EDE7FF}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem;margin-bottom:2.25rem;font-weight:600}
+.hero-meta div{display:flex;flex-direction:column}
+.hero-meta small{font-weight:500;color:#D9CCFF;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:1rem}
+.countdown{display:flex;gap:1rem;margin-top:3rem;flex-wrap:wrap}
+.countdown div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.8rem 1.1rem;min-width:88px;text-align:center}
+.countdown strong{display:block;font-family:var(--head);font-size:2rem}
+.countdown span{font-size:.8rem;color:#D9CCFF;text-transform:uppercase;letter-spacing:.06em}
+.access-note{margin-top:2rem;font-size:.95rem;color:#EDE7FF;display:flex;gap:.5rem;align-items:center}
+
+/* Sections */
+section{padding:5rem 0}
+.alt{background:var(--bg-2)}
+.section-head{max-width:720px;margin-bottom:2.75rem}
+.section-head .kicker{color:var(--primary);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem}
+.section-head h2{font-size:clamp(2rem,4vw,2.75rem);margin:.4rem 0 .75rem}
+.section-head p{color:var(--text-2)}
+.grid{display:grid;gap:1.5rem}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.75rem}
+.card h3{font-size:1.3rem;margin-bottom:.5rem}
+.card p{color:var(--text-2)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem}
+.stat{border-left:4px solid var(--primary);padding:.25rem 0 .25rem 1.25rem}
+.stat strong{font-family:var(--head);font-size:2.6rem;color:var(--primary);display:block}
+.stat span{color:var(--text-2)}
+
+/* Agenda */
+.filters{display:flex;flex-wrap:wrap;gap:1rem;align-items:end;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.25rem;margin-bottom:2rem}
+.field{display:flex;flex-direction:column;gap:.35rem;flex:1 1 200px}
+.field label{font-weight:600;font-size:.9rem}
+.field input,.field select{font:inherit;padding:.65rem .8rem;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--text)}
+.field input:focus,.field select:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px var(--lavender)}
+.btn-clear{background:none;border:2px solid var(--primary);color:var(--primary)}
+.btn-clear:hover{background:var(--primary);color:#fff}
+.results{color:var(--muted);margin-bottom:1rem;font-weight:500}
+.slot{display:grid;grid-template-columns:110px 1fr;gap:1.5rem;padding:1.5rem 0;border-top:1px solid var(--line)}
+.slot>h3{font-size:1.15rem;color:var(--primary);padding-top:.25rem}
+.slot-items{display:grid;gap:1rem}
+@media (max-width:640px){.slot{grid-template-columns:1fr;gap:.75rem}}
+.session{background:#fff;border:1px solid var(--line);border-left:5px solid var(--primary);border-radius:12px;padding:1.25rem 1.4rem}
+.session.break{border-left-color:var(--accent);background:#fdf0ea}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.6rem}
+.tag{font-size:.78rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;background:var(--lavender);color:var(--primary)}
+.tag.level{background:#f1f5f9;color:var(--text-2)}
+.tag.time{background:var(--primary);color:#fff}
+.session h4{font-family:var(--head);font-size:1.2rem;margin-bottom:.35rem}
+.session p{color:var(--text-2);font-size:.98rem}
+.speakers{display:flex;flex-wrap:wrap;gap:1rem;margin-top:.9rem}
+.speaker{display:flex;align-items:center;gap:.6rem}
+.avatar{width:40px;height:40px;border-radius:50%;background:var(--primary);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;flex:none}
+.speaker small{display:block;color:var(--muted);font-size:.85rem;line-height:1.3}
+.session-actions{margin-top:1rem}
+.add-btn{font:inherit;font-size:.9rem;font-weight:600;padding:.45rem .95rem;border-radius:999px;border:2px solid var(--primary);background:#fff;color:var(--primary);cursor:pointer}
+.add-btn[aria-pressed="true"]{background:var(--primary);color:#fff}
+.empty{padding:2rem;text-align:center;color:var(--muted)}
+.draft-note{font-size:.9rem;color:var(--muted);margin-top:1.5rem}
+
+/* Audience */
+.audience{counter-reset:n;list-style:none}
+.audience li{counter-increment:n;display:flex;gap:1rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.25rem 1.4rem;font-weight:600}
+.audience li::before{content:counter(n,decimal-leading-zero);font-family:var(--head);font-size:1.4rem;color:var(--primary);font-weight:800;line-height:1.2}
+
+/* Partner */
+.partner{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:center}
+@media (max-width:860px){.partner{grid-template-columns:1fr}}
+.partner-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem}
+.partner-stats div{background:var(--bg);border-radius:12px;padding:1rem;text-align:center}
+.partner-stats strong{display:block;font-family:var(--head);font-size:1.6rem;color:var(--primary)}
+.partner-stats span{font-size:.85rem;color:var(--text-2)}
+
+/* Sponsors */
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.25rem}
+.tier{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.75rem;display:flex;flex-direction:column}
+.tier.featured{border:2px solid var(--primary);box-shadow:0 12px 32px rgba(89,32,232,.15)}
+.tier h3{font-size:1.25rem}
+.tier .price{font-family:var(--head);font-size:2.2rem;font-weight:800;color:var(--primary);margin:.4rem 0 1rem}
+.tier .price small{font-size:1rem;color:var(--muted);font-weight:500}
+.tier ul{list-style:none;display:grid;gap:.55rem;color:var(--text-2);font-size:.97rem;flex:1}
+.tier li{padding-left:1.5rem;position:relative}
+.tier li::before{content:"✓";position:absolute;left:0;color:var(--primary);font-weight:800}
+.tier .btn{margin-top:1.5rem}
+
+/* Venue + FAQ */
+.venue{background:var(--primary-dark);color:#fff;border-radius:24px;padding:3rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media (max-width:760px){.venue{grid-template-columns:1fr;padding:2rem}}
+.venue h2{font-size:2.2rem;margin-bottom:.75rem}
+.venue p{color:#EDE7FF}
+.venue dl{display:grid;gap:1rem}
+.venue dt{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--lavender)}
+.venue dd{font-weight:600;font-size:1.1rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.35rem}
+details+details{margin-top:.75rem}
+summary{cursor:pointer;font-weight:700;font-size:1.05rem}
+details p{margin-top:.75rem;color:var(--text-2)}
+
+/* CTA + footer */
+.cta{background:var(--lavender);text-align:center;padding:4.5rem 0}
+.cta h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:.75rem}
+.cta p{max-width:56ch;margin:0 auto 2rem;color:var(--text-2)}
+footer{background:var(--text);color:#cbd5e1;padding:3rem 0;font-size:.95rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2rem}
+footer a{color:#fff}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+footer ul{list-style:none;display:grid;gap:.35rem}
+.feature{background:var(--primary);color:#fff;border-color:var(--primary)}
+.feature h3{color:#fff}.feature p{color:#EDE7FF}
+.about-grid{display:grid;grid-template-columns:2fr 1fr;gap:1.5rem;margin-top:3.5rem;align-items:stretch}
+@media (max-width:900px){.about-grid{grid-template-columns:1fr}}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;margin-top:2.5rem}
+.person figure{margin:0}
+.person img{border-radius:20px;aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.person figcaption{margin-top:.75rem;color:var(--text-2);font-size:.95rem}
+.muui-logo{height:44px;width:auto;border-radius:6px;margin-bottom:1rem}
+.partners-img{border-radius:20px;background:var(--bg);padding:1rem;margin-top:1.5rem;width:100%}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="header">
+  <nav class="container nav" aria-label="Main">
+    <div style="display:flex;align-items:center;gap:1.25rem">
+      <a href="../index.html" class="logo" aria-label="Usable, back to the main website">
+        <img src="../logo.png" alt="" aria-hidden="true">Usable<span class="dot" aria-hidden="true">.</span>
+      </a>
+      <a href="../index.html" class="back">← usable.digital</a>
+    </div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#agenda">Agenda</a></li>
+      <li><a href="#audience">Who attends</a></li>
+      <li><a href="#sponsors">Sponsors</a></li>
+      <li><a href="#venue">Venue</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn btn-primary" href="#register">Register</a>
+  </nav>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-grid"><div>
+      <span class="eyebrow">Europe meets Korea · 1st Seoul Edition</span>
+      <h1 id="hero-title">Rethinking <span>Disability</span></h1>
+      <p class="lead">Bringing European perspectives on accessibility and inclusion to Korea, and learning from Korean experience in return. One day of talks, live research and conversation.</p>
+      <div class="hero-meta">
+        <div><small>Date</small>11 May 2027</div>
+        <div><small>Venue</small>HeyGround Seoul</div>
+        <div><small>Format</small>In person · Accessibility-friendly</div>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#register">Reserve your seat</a>
+        <a class="btn btn-outline" href="#agenda">See the agenda</a>
+      </div>
+      <div class="countdown" role="timer" aria-label="Time until the conference">
+        <div><strong id="cd-days">--</strong><span>Days</span></div>
+        <div><strong id="cd-hours">--</strong><span>Hours</span></div>
+        <div><strong id="cd-mins">--</strong><span>Minutes</span></div>
+      </div>
+      <p class="core">Two perspectives. One shared direction.</p>
+    </div>
+    <img class="photo" src="img/panel.jpg" alt="A round-table talk on stage: four young women, three in power wheelchairs and one in a manual wheelchair, smile as one speaks into a microphone, while the audience and a camera operator look on.">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Why Seoul, why now</span>
+        <h2 id="about-title">Turning momentum into everyday change</h2>
+        <p>Korea's accessibility ecosystem is in motion. Advocacy has pushed mobility rights into public debate, and institutions now face real consequences when they fall short. Yet everyday barriers remain, from subway transfers to hiring. That gap is where European experience and local expertise can meet.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>2.63M</strong><span>registered people with disabilities in Korea (2024), about 5.1% of the population</span></div>
+        <div class="stat"><strong>28×</strong><span>longer for wheelchair users to transfer between Seoul subway lines</span></div>
+        <div class="stat"><strong>276 / 779</strong><span>public institutions fined in 2024 for missing the disability hiring quota</span></div>
+        <div class="stat"><strong>2021–26</strong><span>subway protests and an open public debate on mobility rights</span></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="grid g2">
+          <div class="card"><h3>Expert talks</h3><p>Talks from people with European experience in accessibility and inclusion.</p></div>
+          <div class="card feature"><h3>Awareness survey</h3><p>Live results on how awareness of disability differs between Europe and Korea.</p></div>
+          <div class="card feature"><h3>Networking and exchange</h3><p>A space to share challenges and perspectives, and to learn from each other.</p></div>
+          <div class="card"><h3>From insight to action</h3><p>We bring these insights into Korea's ecosystem to improve accessibility.</p></div>
+        </div>
+        <img class="photo" src="img/audience.jpg" alt="A full audience at an accessibility event in Seoul, with many attendees using wheelchairs, listening to a talk.">
+      </div>
+    </div>
+  </section>
+
+  <!-- Agenda -->
+  <section id="agenda" class="alt" aria-labelledby="agenda-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">11 May 2027 · KST</span>
+        <h2 id="agenda-title">Agenda</h2>
+        <p>Filter by track or level, and save the sessions you don't want to miss. All sessions have live captions and Korean–English interpretation.</p>
+      </div>
+
+      <form class="filters" role="search" aria-label="Filter sessions" onsubmit="return false">
+        <div class="field">
+          <label for="f-search">Search</label>
+          <input id="f-search" type="search" placeholder="Topic, speaker…">
+        </div>
+        <div class="field">
+          <label for="f-track">Track</label>
+          <select id="f-track">
+            <option value="">All tracks</option>
+            <option>Lived Experience</option>
+            <option>Policy & Society</option>
+            <option>Digital Accessibility</option>
+            <option>Business & ESG</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-level">Level</label>
+          <select id="f-level">
+            <option value="">All levels</option>
+            <option>Intro</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-mine">Show</label>
+          <select id="f-mine">
+            <option value="">All sessions</option>
+            <option value="mine">My agenda only</option>
+          </select>
+        </div>
+        <button type="button" class="btn btn-clear" id="f-clear">Clear filters</button>
+      </form>
+
+      <p class="results" id="results" aria-live="polite"></p>
+      <div id="agenda-list"></div>
+      <p class="draft-note">Draft programme: speakers and times will be confirmed closer to the event.</p>
+    </div>
+  </section>
+
+  <!-- Audience -->
+  <section id="audience" aria-labelledby="aud-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Who will you meet?</span>
+        <h2 id="aud-title">A diverse community making accessibility part of everyday life</h2>
+        <p>The conference is open to all audiences, including experts in the field.</p>
+      </div>
+      <ol class="audience grid g3">
+        <li>People with lived experience of disability</li>
+        <li>Disability rights and accessibility organizations from Europe and Korea</li>
+        <li>Corporate ESG, CSR and inclusion teams</li>
+        <li>Public sector and embassies</li>
+        <li>Designers, developers and testers</li>
+        <li>Students and researchers</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Organizers -->
+  <section class="alt" aria-labelledby="org-title">
+    <div class="container">
+      <div class="section-head" style="margin-bottom:0">
+        <span class="kicker">Organized by</span>
+        <h2 id="org-title">Usable × Muui</h2>
+      </div>
+      <div class="people">
+        <div class="person"><figure><img src="img/founders.jpg" alt="The two founders of Usable smiling in front of a brick wall."><figcaption>The Usable team</figcaption></figure></div>
+        <div class="person"><figure><img src="img/yunhui.jpg" alt="Yun-hui Hong standing in a busy Seoul subway station."><figcaption>Yun-hui Hong, Founder and Executive Director of Muui</figcaption></figure></div>
+      </div>
+    </div>
+    <div class="container partner" style="margin-top:3rem">
+      <div>
+        <p><strong>Usable</strong> is two entrepreneurs tackling digital accessibility by working with real users, with a network of more than 110 testers with different disabilities. We're in Seoul to become part of the local ecosystem and to build bridges between Asia and Europe.</p>
+        <p style="margin-top:1rem"><strong>Muui</strong>, our local partner, is a South Korean non-profit removing physical, social and psychological barriers so that disability stops being an everyday obstacle. <strong>Proceeds from the conference fund its work on the ground.</strong></p>
+      </div>
+      <div class="card">
+        <img class="muui-logo" src="img/muui-logo.jpg" alt="Muui logo">
+        <h3>Muui in numbers</h3>
+        <div class="partner-stats">
+          <div><strong>200+</strong><span>citizen researchers</span></div>
+          <div><strong>2016</strong><span>mapping Seoul's subway</span></div>
+          <div><strong>Online</strong><span>routes at subwaytransfer.kr</span></div>
+        </div>
+        <p style="margin-top:1.25rem;font-size:.95rem">Led by Yun-hui Hong, Founder and Executive Director.</p>
+      </div>
+    </div>
+    <div class="container" style="margin-top:3rem">
+      <h3 style="font-size:1.4rem">Muui has collaborated with</h3>
+      <img class="partners-img" src="img/partners.jpg" alt="Logos of organizations Muui has worked with, including LG Electronics, Seoul Metro, Seoul Metropolitan Government, Boehringer Ingelheim, MUSINSA, SM Entertainment, Kiwoom Securities, Hongik University and Impact Square, among others.">
+    </div>
+  </section>
+
+  <!-- Sponsors -->
+  <section id="sponsors" aria-labelledby="sp-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Become a sponsor</span>
+        <h2 id="sp-title">Partner up in building accessible bridges</h2>
+        <p>Support the first Seoul edition and put your brand in front of the people shaping accessibility in Korea.</p>
+      </div>
+      <div class="tiers">
+        <article class="tier">
+          <h3>Bronze</h3><p class="price">€1,250</p>
+          <ul><li>Logo on the sponsors' poster</li><li>Logo on our website and in the email footer</li></ul>
+          <a class="btn btn-dark" href="mailto:ricardo@team-nexio.com?subject=Bronze%20sponsorship">Choose Bronze</a>
+        </article>
+        <article class="tier">
+          <h3>Silver</h3><p class="price">€2,750</p>
+          <ul><li>Everything in Bronze</li><li>Logo on a stage banner</li><li>Promotion on screens during the event</li><li>Social media shout-out (Instagram and TikTok)</li></ul>
+          <a class="btn btn-dark" href="mailto:ricardo@team-nexio.com?subject=Silver%20sponsorship">Choose Silver</a>
+        </article>
+        <article class="tier featured">
+          <h3>Gold</h3><p class="price">€5,000</p>
+          <ul><li>Everything in Silver</li><li>Exhibition stand</li><li>Event photo and video content for your channels</li><li>Mention at the start and end of the event</li></ul>
+          <a class="btn btn-primary" href="mailto:ricardo@team-nexio.com?subject=Gold%20sponsorship">Choose Gold</a>
+        </article>
+        <article class="tier">
+          <h3>Platinum</h3><p class="price">€8,500</p>
+          <ul><li>Everything in Gold</li><li>Main partner with naming rights</li><li>50-minute presentation slot</li></ul>
+          <a class="btn btn-dark" href="mailto:ricardo@team-nexio.com?subject=Platinum%20sponsorship">Choose Platinum</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Venue -->
+  <section id="venue" class="alt" aria-labelledby="venue-title">
+    <div class="container">
+      <div class="venue">
+        <div>
+          <h2 id="venue-title">HeyGround Seoul</h2>
+          <p>A step-free venue in Seoul, chosen so everyone can get in, move around and take part comfortably.</p>
+        </div>
+        <dl>
+          <div><dt>Date</dt><dd>Tuesday, 11 May 2027</dd></div>
+          <div><dt>Doors open</dt><dd>9:00 KST</dd></div>
+          <div><dt>Accessibility</dt><dd>Step-free access · Accessible toilets · Live captions · Interpretation · Quiet room</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container" style="max-width:820px">
+      <div class="section-head"><span class="kicker">FAQ</span><h2 id="faq-title">Good to know</h2></div>
+      <details><summary>Who is the conference for?</summary><p>Everyone interested in disability and inclusion: people with lived experience, organizations, companies, the public sector, designers, developers, students and researchers. No prior expertise is needed.</p></details>
+      <details><summary>What language are the talks in?</summary><p>Talks are in English or Korean, with Korean–English interpretation and live captions for every session.</p></details>
+      <details><summary>I need an accommodation. Who do I ask?</summary><p>Write to <a href="mailto:ricardo@team-nexio.com">ricardo@team-nexio.com</a> when you register and tell us what you need. We'll do our best to make it work.</p></details>
+      <details><summary>Where does the money go?</summary><p>Proceeds from the conference fund Muui's work removing barriers for people with disabilities in Seoul.</p></details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="register" aria-labelledby="cta-title">
+    <div class="container">
+      <h2 id="cta-title">Join us in Seoul on 11 May 2027</h2>
+      <p>Seats are limited. Reserve yours, or get in touch to sponsor or speak.</p>
+      <div class="hero-cta" style="justify-content:center">
+        <a class="btn btn-dark" href="mailto:ricardo@team-nexio.com?subject=Rethinking%20Disability%20registration">Reserve your seat</a>
+        <a class="btn btn-dark" style="background:#fff;color:var(--primary-dark)" href="https://calendly.com/ricardo-team-nexio/30min">Book a call</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container foot">
+    <div>
+      <h3>Rethinking Disability 2027</h3>
+      <p>Accessibility Conference · Europe meets Korea<br>11 May 2027 · HeyGround Seoul</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul>
+        <li>Ricardo Intriago Zavala</li>
+        <li><a href="mailto:ricardo@team-nexio.com">ricardo@team-nexio.com</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Organizers</h3>
+      <ul>
+        <li><a href="../index.html">usable.digital</a></li>
+        <li><a href="https://muui.or.kr">muui.or.kr</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Draft agenda: edit freely
+const sessions = [
+  {time:"09:00", end:"09:45", title:"Registration & welcome coffee", type:"break"},
+  {time:"09:45", end:"10:00", title:"Opening: Why rethink disability?", track:"Policy & Society", level:"Intro",
+   desc:"Welcome from Usable and Muui, and why Europe and Korea have a lot to learn from each other.",
+   speakers:[{n:"Ricardo Intriago Zavala",r:"Co-founder, Usable"},{n:"Yun-hui Hong",r:"Founder & Executive Director, Muui"}]},
+  {time:"10:00", end:"10:40", title:"Mapping Seoul's subway, one transfer at a time", track:"Lived Experience", level:"Intro",
+   desc:"How 200+ citizen researchers documented accessible routes, and what the data says about everyday mobility.",
+   speakers:[{n:"Yun-hui Hong",r:"Muui"}]},
+  {time:"10:40", end:"11:20", title:"Testing with real users: lessons from 110+ testers", track:"Digital Accessibility", level:"Intermediate",
+   desc:"What usability testing with people with disabilities reveals that automated checks never will.",
+   speakers:[{n:"Usable team",r:"Usable"}]},
+  {time:"11:20", end:"11:40", title:"Break & networking", type:"break"},
+  {time:"11:40", end:"12:20", title:"European accessibility law: what the EAA changes", track:"Policy & Society", level:"Intermediate",
+   desc:"The European Accessibility Act in practice, and what Korean organizations can take from it.",
+   speakers:[{n:"Speaker TBA",r:"European expert"}]},
+  {time:"12:20", end:"13:30", title:"Lunch", type:"break"},
+  {time:"13:30", end:"14:10", title:"Live results: the Europe–Korea awareness survey", track:"Policy & Society", level:"Intro",
+   desc:"Live results on how awareness of disability differs between Europe and Korea.",
+   speakers:[{n:"Usable × Muui",r:"Research team"}]},
+  {time:"14:10", end:"14:50", title:"Beyond the hiring quota: inclusion that works", track:"Business & ESG", level:"Intermediate",
+   desc:"Moving from fines to real inclusion: practical steps for ESG, CSR and HR teams.",
+   speakers:[{n:"Speaker TBA",r:"Corporate inclusion lead"}]},
+  {time:"14:50", end:"15:30", title:"Accessible design systems from day one", track:"Digital Accessibility", level:"Advanced",
+   desc:"Building accessibility into components, tokens and QA so it scales across products.",
+   speakers:[{n:"Speaker TBA",r:"Design & engineering"}]},
+  {time:"15:30", end:"15:50", title:"Break & networking", type:"break"},
+  {time:"15:50", end:"16:40", title:"Panel: Nothing about us without us", track:"Lived Experience", level:"Intro",
+   desc:"People with lived experience from Europe and Korea on what real participation looks like.",
+   speakers:[{n:"Panelists TBA",r:"Europe & Korea"}]},
+  {time:"16:40", end:"17:00", title:"Closing: from insight to action", track:"Policy & Society", level:"Intro",
+   desc:"Key takeaways and the next steps for Korea's accessibility ecosystem.",
+   speakers:[{n:"Usable × Muui",r:"Organizers"}]},
+  {time:"17:00", end:"18:30", title:"Networking reception", type:"break"}
+];
+
+const KEY="rd27-myagenda";
+const store={get(){try{return JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){return[]}},set(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}};
+let mine=new Set(store.get());
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const initials=n=>n.split(/\s+/).map(w=>w[0]).join("").slice(0,2).toUpperCase();
+
+function render(){
+  const q=$("f-search").value.trim().toLowerCase(), tr=$("f-track").value, lv=$("f-level").value, my=$("f-mine").value==="mine";
+  const anyFilter=q||tr||lv||my;
+  const list=sessions.map((s,i)=>({...s,id:i})).filter(s=>{
+    if(s.type==="break") return !anyFilter;
+    if(tr&&s.track!==tr) return false;
+    if(lv&&s.level!==lv) return false;
+    if(my&&!mine.has(s.id)) return false;
+    if(q){const hay=(s.title+" "+s.desc+" "+s.speakers.map(p=>p.n+" "+p.r).join(" ")).toLowerCase(); if(!hay.includes(q)) return false;}
+    return true;
+  });
+  const talks=list.filter(s=>s.type!=="break").length;
+  $("results").textContent=`Showing ${talks} session${talks===1?"":"s"}`;
+  if(!list.length){$("agenda-list").innerHTML='<p class="empty">No sessions match these filters.</p>';return;}
+  $("agenda-list").innerHTML=list.map(s=>{
+    const inner = s.type==="break"
+      ? `<div class="session break"><h4>${esc(s.title)}</h4><p>${s.time}–${s.end}</p></div>`
+      : `<article class="session" aria-labelledby="s${s.id}">
+          <div class="tags"><span class="tag time">${s.time}–${s.end}</span><span class="tag">${esc(s.track)}</span><span class="tag level">${esc(s.level)}</span></div>
+          <h4 id="s${s.id}">${esc(s.title)}</h4>
+          <p>${esc(s.desc)}</p>
+          <div class="speakers">${s.speakers.map(p=>`<div class="speaker"><span class="avatar" aria-hidden="true">${initials(p.n)}</span><span>${esc(p.n)}<small>${esc(p.r)}</small></span></div>`).join("")}</div>
+          <div class="session-actions"><button type="button" class="add-btn" data-id="${s.id}" aria-pressed="${mine.has(s.id)}">${mine.has(s.id)?"✓ In my agenda":"+ Add to my agenda"}<span class="sr-only">: ${esc(s.title)}</span></button></div>
+        </article>`;
+    return `<div class="slot"><h3>${s.time}</h3><div class="slot-items">${inner}</div></div>`;
+  }).join("");
+}
+$("agenda-list").addEventListener("click",e=>{
+  const b=e.target.closest(".add-btn"); if(!b) return;
+  const id=+b.dataset.id; mine.has(id)?mine.delete(id):mine.add(id);
+  store.set([...mine]);
+  render(); document.querySelector(`.add-btn[data-id="${id}"]`)?.focus();
+});
+["f-search","f-track","f-level","f-mine"].forEach(id=>$(id).addEventListener("input",render));
+$("f-clear").addEventListener("click",()=>{["f-search","f-track","f-level","f-mine"].forEach(id=>$(id).value="");render();$("f-search").focus();});
+render();
+
+// Countdown to 11 May 2027, 09:00 KST
+const target=new Date("2027-05-11T09:00:00+09:00").getTime();
+function tick(){
+  const d=Math.max(0,target-Date.now());
+  $("cd-days").textContent=Math.floor(d/864e5);
+  $("cd-hours").textContent=String(Math.floor(d/36e5)%24).padStart(2,"0");
+  $("cd-mins").textContent=String(Math.floor(d/6e4)%60).padStart(2,"0");
+}
+tick(); setInterval(tick,30000);
+</script>
+</body>
+</html>
